@@ -1,11 +1,11 @@
 # Arindom Paul
 
-I build AI tools that show their source and leave the final decision to a person.
+I build AI-powered applications and automations that solve real business problems. Python, Next.js, Claude & OpenAI APIs.
 
 ## Projects
 
 **[Aircraft Listing Desk](https://github.com/Arindom0411/aircraft-listing-desk)**<br>
-Turns a seller's messy message into a checked aircraft listing. A person approves before anything is published. On 20 made-up test messages, the AI got 99% of fields right, compared with 68% for simple text rules.<br>
+Converts unstructured seller messages into validated aircraft listings, with human approval before publication. Across 20 synthetic test messages, AI achieved 99% field-level accuracy, compared with 68% using rule-based extraction.<br>
 *Next.js, TypeScript, PostgreSQL, Claude API*
 
 **[Closed Law Library](https://github.com/Arindom0411/closed-law-library)**<br>
