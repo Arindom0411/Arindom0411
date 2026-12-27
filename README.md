@@ -16,4 +16,8 @@ Answers legal questions only from the laws you choose, and checks every quote wo
 Copies approved customers from Baserow into Odoo and writes the result back. Links existing customers instead of duplicating them, and flags unclear matches for a person to review.<br>
 *Python, Baserow API, Odoo API*
 
-All three are personal projects. Designed and built by me using Claude.
+**[ATM Receipt Pipeline](https://github.com/Arindom0411/atm-receipt-pipeline)**<br>
+Turns scanned ATM cash receipts into checked PostgreSQL records. Corrects a value only when another field on the receipt confirms it, and sends doubtful receipts to a person for review.<br>
+*Python, Tesseract OCR, PostgreSQL, Streamlit*
+
+All four are personal projects, designed and built by me using AI coding tools.
